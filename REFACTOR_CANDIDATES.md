@@ -28,6 +28,9 @@ the June "coordinated bump" concern is obsolete: the listed tiers `0.2.8`/`0.8.1
 was FORCED, not discretionary: `^0.13.0` predates the SDK's `/fs` subpath the fs
 accessor now delegates to.
 
+Bumped to exact **`0.93.2`** on 2026-12-22 (R3-1274): the first pin here whose SDK
+(0.83.0 on) asks the host for the task input instead of waiting for it to be pushed.
+
 ## Vocabulary (Phase 2)
 
 No `kernel` / `principal`-as-grantee in `src/`. `main.tsx` carries no app
